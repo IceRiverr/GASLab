@@ -45,6 +45,7 @@ GASLab/
 
 - [Lesson 001 — GAS 究竟在解决什么问题？](lessons/001-why-gas.md)
 - [Lesson 002 — GAS 的模块组成与依赖关系](lessons/002-module-architecture.md)
+- [Lesson 003 — AbilitySystemComponent 的职责与内部结构](lessons/003-ability-system-component.md)
 
 完整课程目录见 [CURRICULUM.md](CURRICULUM.md)。读者无需原始 Chat 即可学习已归档章节。
 
