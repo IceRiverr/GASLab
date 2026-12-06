@@ -2,7 +2,7 @@
 
 > 北极星：建立对 Gameplay Ability System 的源码级理解，能够独立解释、预测、诊断、设计和扩展其运行机制，并将知识应用于高质量动作游戏开发。
 
-GASLab 是个人长期学习与研究实验室，不是以功能数量为目标的战斗框架。Chat 是主要学习场所，GitHub 是持久化知识与证据载体，Codex 和本地 UE 按需承担实验实现与运行。AI 帮助学习者理解，而不是替代学习者理解。
+GASLab 是个人长期学习与研究实验室，也是一套持续编写的《Unreal Engine GAS 源码深度解析》正式技术教材，不是以功能数量为目标的战斗框架。Chat 是主要学习场所，GitHub 是持久化知识与证据载体，Codex 和本地 UE 按需承担实验实现与运行。AI 帮助学习者理解，而不是替代学习者理解。
 
 ## 开始或继续学习
 
@@ -32,14 +32,21 @@ GASLab/
   AGENTS.md
   CURRICULUM.md
   PROGRESS.md
-  lessons/       # 已学习的课程笔记
+  lessons/       # 可脱离 Chat 独立阅读的正式教材
   wiki/          # 成熟主题的综合知识
   experiments/   # 实验规格、证据与结论
   references/    # 按需积累资料与源码索引
   project/       # 未来实际 UE 工程
 ```
 
-初始化只创建根目录四份文档，不创建空白课程或 UE 工程。
+不预生成空白课程或 UE 工程。每课经确认后编写为独立教材，保留完整推导、代码示例、图表、源码依据、反例和练习解析；归档不是摘要。个人掌握情况单独维护在 PROGRESS.md。
+
+## 已归档教材
+
+- [Lesson 001 — GAS 究竟在解决什么问题？](lessons/001-why-gas.md)
+- [Lesson 002 — GAS 的模块组成与依赖关系](lessons/002-module-architecture.md)
+
+完整课程目录见 [CURRICULUM.md](CURRICULUM.md)。读者无需原始 Chat 即可学习已归档章节。
 
 ## 成功标准
 
